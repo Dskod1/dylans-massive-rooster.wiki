@@ -1,0 +1,3 @@
+The Estate (Tentative title) Main Story:
+
+The player is a character named Sam Vargas, recently arriving at his Uncle Jonathan Vargas' Estate and private island which Sam has recently inherited. Jonathan Vargas was a scientist who claimed to have opened a portal into a parallel universe, but nobody believed him of course. He continued to act more and more irrational until the rest of the family agreed to have him committed to a mental hospital for his own safety. He died, leaving Sam the entire estate. You were the only one opposed his incarceration, and so presumably that is why he left everything to you.
